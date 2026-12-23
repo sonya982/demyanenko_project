@@ -1,0 +1,10 @@
+import math
+print("Введите длину первой стороны: ")
+s1 = input()
+print("Введите длину второй стороны: ")
+s2 = input()
+print("Введите измерения угла между сторонами: ")
+u = input()
+u_rad = math.radians(float(u))
+a = math.sqrt((float(s1)**2.0)+(float(s2)**2.0)-(2.0*float(s1)*float(s2)*(math.cos(float(u_rad)))))
+print("Ответ: ", a)
